@@ -8,6 +8,10 @@ Welcome to the webproxy-jungle wiki!
 - `setenv(variable name, overwrite)`: set the environmental variable. If overwrite is nonzero, value already existed will be changed.
 - `Dup2(fd, STDOUT_FILENO)`: redirect child process's STDOUT_FILENO to fd (STDOUT_FILENO = fd)
 - `Execve(filename, emptylist, environ)` : run executable object file (p.721, CSAPP)
+    - environ: pointer for evironmental variables array
+    - emptylist: buffer for result of execution.
+
+
 
 
 
