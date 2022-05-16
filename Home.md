@@ -5,8 +5,8 @@ Welcome to the webproxy-jungle wiki!
 > CGI: Common Gateway Interface
 - We can pass the variables for dynamic content using CGI Environment Variables.
 - When server gets request for dynamic content, server forks a child process and then run CGI program in the context of the child.
-- `setenv(variable name, overwrite), `: set the environmental variable. If overwrite is nonzero, value already existed will be changed.
-- `
+- `setenv(variable name, overwrite)`: set the environmental variable. If overwrite is nonzero, value already existed will be changed.
+- `Dup2(old, new)`: make old be the copy of new.
 
 
 
