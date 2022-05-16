@@ -9,7 +9,8 @@ Welcome to the webproxy-jungle wiki!
 - `Dup2(fd, STDOUT_FILENO)`: redirect child process's STDOUT_FILENO to fd (STDOUT_FILENO = fd)
 - `Execve(const char *pathname, char *const argv[], char *const envp[])` : run executable object file (p.721, CSAPP)
     - argv: pointer for command-line arguments
-    - envp: 
+    - envp: environ이라는 변수는 어디서 나온거임
+
 
 
 
