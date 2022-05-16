@@ -7,9 +7,9 @@ Welcome to the webproxy-jungle wiki!
 - When server gets request for dynamic content, server forks a child process and then run CGI program in the context of the child.
 - `setenv(variable name, overwrite)`: set the environmental variable. If overwrite is nonzero, value already existed will be changed.
 - `Dup2(fd, STDOUT_FILENO)`: redirect child process's STDOUT_FILENO to fd (STDOUT_FILENO = fd)
-- `Execve(filename, emptylist, environ)` : run executable object file (p.721, CSAPP)
-    - environ: pointer for evironmental variables array
-    - emptylist: buffer for result of execution.
+- `Execve(const char *pathname, char *const argv[], char *const envp[])` : run executable object file (p.721, CSAPP)
+    - argv: pointer for command-line arguments
+    - envp: 
 
 
 
