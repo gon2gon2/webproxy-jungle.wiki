@@ -17,13 +17,12 @@ Welcome to the webproxy-jungle wiki!
 - [다른 사람들에게선 `QUERY_STRING`이 나오지 않는데 나만 나오는 버그](https://github.com/gon2gon2/webproxy-jungle/issues/2)
 - [자동채점 프로그램(driver.sh)이 프록시와 캐시를 채점 못하는 버그](https://github.com/gon2gon2/webproxy-jungle/issues/14)
 - [`serve_dynamic`에 `HEADER` 요청을 했는데 `GET`처럼 오는 이유](https://github.com/gon2gon2/webproxy-jungle/issues/14)
-## Issues(나중에 돌아볼 문제들)
+## Issues(아직 해결하지 못한)
 - [Part 3. 캐싱](https://github.com/gon2gon2/webproxy-jungle/issues/11)
 - [server에서 proxy에서 오는 요청만 응답하게 개선](https://github.com/gon2gon2/webproxy-jungle/issues/12)
 - [재진입 가능성이란?](https://github.com/gon2gon2/webproxy-jungle/issues/16)
 - [병렬로 덧셈하기](https://github.com/gon2gon2/webproxy-jungle/issues/15)
 - [build http header 로직 이해](https://github.com/gon2gon2/webproxy-jungle/issues/13)
-- [](https://github.com/gon2gon2/webproxy-jungle/issues/15)
 
 
 
