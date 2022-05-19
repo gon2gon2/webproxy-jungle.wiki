@@ -12,6 +12,11 @@ Welcome to the webproxy-jungle wiki!
     - envp: <a href="https://man7.org/linux/man-pages/man7/environ.7.html">environ</a>
 
 
+## Issues(Problems)
+[html이 렌더링되지 않고 태그가 그대로 나오는(plain text) 버그](https://github.com/gon2gon2/webproxy-jungle/issues/1)
+[다른 사람들에게선 `QUERY_STRING`이 나오지 않는데 나만 나오는 버그](https://github.com/gon2gon2/webproxy-jungle/issues/2)
+[자동채점 프로그램(driver.sh)이 프록시와 캐시를 채점 못하는 버그](https://github.com/gon2gon2/webproxy-jungle/issues/14)
+[`serve_dynamic`에 `HEADER` 요청을 했는데 `GET`처럼 오는 이유](https://github.com/gon2gon2/webproxy-jungle/issues/14)
 
 
 
